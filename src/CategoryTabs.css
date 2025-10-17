@@ -1,0 +1,22 @@
+.category-tabs-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+.category-tab-button {
+ padding: 100px;
+}
+
+.category-tab-button:hover {
+  background-color: #e0e0e0;
+}
+
+.category-tab-button.active {
+  background-color: #6a0dad;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

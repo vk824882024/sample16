@@ -1,0 +1,294 @@
+
+html
+{
+  margin: 0;
+  padding: 0;
+  background-position: left;
+}
+*
+{
+    scroll-behavior: smooth;
+    margin:0;
+    padding: 0;
+}   
+video
+{
+  width: 100%;
+}
+nav
+{
+  font-size: 13px;
+}
+nav,ul,li,a
+{
+  color: black;
+}
+/* .card:hover
+{
+ transform:translateY(-20px);
+ transition: 0.6s ease-in;
+} */
+@keyframes fadeIn{
+    from{
+       opacity: 0;  
+       
+    }
+    to{
+        opacity: 1;
+        transition: 0.2s;
+       
+      
+    }
+}
+body
+{
+    animation:  fadeIn 1.5s ease-out;
+    min-height: 40px;
+    background-size:cover ;
+    background-repeat: no-repeat;
+    scroll-margin-left: none;
+    
+}
+#round
+{
+position:absolute;
+
+}
+#fade
+{
+  animation: fadeIn 1.5s ease-out;
+}
+.header
+{
+/* background-image: linear-gradient(hsla(0, 0%, 0%, 0.933),#000000d1,rgba(0, 0, 0, 0.1)),url('./food-4k.jpg'); */
+background-size: cover;
+}
+
+.App 
+{
+height: 100px;
+
+}
+.link
+{
+  color: white;
+  font-size: 50px;
+  text-decoration: none;
+  border-right: 1px solid white;
+}
+a 
+{
+  color: white;
+  font-size:20px;
+  margin: 20px;
+  
+}
+
+div .section
+{
+  margin-top:110px;
+}
+nav a{
+  font-size:larger;
+ 
+}
+nav a:hover
+{
+  background-color: red;
+  color:white;
+  transition:0.6s ease-in;
+}
+nav
+{
+   padding:10px;
+   height: 70px;
+}
+.card
+{
+  border-radius:9px;
+}
+
+.scroll-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+#container
+{
+  cursor: grab;
+}
+footer a
+{
+  color: black;
+}
+.scroll-hide {
+  overflow-x: auto;      /* still scrolls */ /* Firefox */
+}
+
+.scroll-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.highlight-text {
+  background-color: #ffd700; /* A shade of yellow */
+  padding: 0 0.5rem;
+
+}
+
+.image-container {
+  /* This is a simple approximation. The original image has a more complex shape. */
+  border: 4px solid #b87a41; /* A reddish-brown border color */
+  border-radius: 50%; /* Or adjust to get an oval shape */
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.menu-section h1 {
+  line-height: 1.2; /* Adjust line spacing */
+}
+.impact-section {
+  background-color: #f7f3ec; /* This color is a close approximation to the background in the image. */
+  padding: 5rem 2rem; /* Adds padding for spacing. */
+}
+
+.impact-text-dark {
+  color: #3b2b2b; /* A dark brown color similar to the text in the image. */
+  line-height: 0.9; /* Reduces line spacing. */
+}
+h1
+{
+  font-weight: bold;
+}
+.impact-text-orange {
+  color: #4d2deb; /* An orange color similar to the "IMPACT" text. */
+  line-height: 0.9;
+}
+.custom-card-img {
+      background-color: #f0f0f0;
+      min-height: 200px;
+    }
+    .badge-press-release {
+      background-color: #d8ff00 !important;
+      color: #000;
+      font-weight: bold;
+    }
+    .card-body .card-title {
+      font-weight: bold;
+    }
+    .card-body .card-text {
+      font-size: 0.9rem;
+    }
+    video
+    {
+      width: 100%;
+    }
+    button:hover
+    {
+      background-color: #6A0DAD;
+      color: #f7f3ec;
+    }
+    #poster
+    {
+      background: linear-gradient(#6A0DAD,#6a0dad89,rosybrown);
+    }
+    .app-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+
+.plan-details {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.plan-price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.feature-item {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.check-mark {
+  color: #6a0dad;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.buy-button {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 1rem;
+}
+.btn-purple:active
+{
+  background-color: #6a0dad;
+}
+.buy-button:hover {
+  background-color: #4b0082;
+}
+.btn-purple {
+            background-color: #6a0dad;
+            color: white;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 12px 24px;
+        }
+.btn-purple:hover{
+   background-color: #6a0dad ;
+}
+        .btn-custom {
+            border-radius: 10px;
+            padding: 12px 24px;
+        }
+.spinner {
+  border: 16px solid #f3f3f3; /* Light grey background */
+  border-top: 16px solid #3498db; /* Blue top border for the "spinning" part */
+  border-radius: 50%; /* Makes it a circle */
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite; /* Apply the animation */
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);  
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
